@@ -1,0 +1,48 @@
+.result-screen {
+  background: linear-gradient(135deg, #0F1B33, #3A7BD5);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  padding: 20px;
+}
+
+.result-screen h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.magic-number {
+  font-size: 5rem;
+  font-weight: 700;
+  margin: 2rem 0;
+  color: #FFD700;
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+.result-screen button {
+  background: #FFD700;
+  color: #0F1B33;
+  border: none;
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.result-screen button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.8);
+}
